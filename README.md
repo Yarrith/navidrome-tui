@@ -1,5 +1,25 @@
 # navidrome-tui
 
+> **Fork notice.** This is a fork of
+> [leandro754/Navidrome-tui](https://github.com/leandro754/Navidrome-tui),
+> taken at commit [`6d855f0`](https://github.com/leandro754/Navidrome-tui/commit/6d855f0b9b4c6dc5f57538563d95c7c085d38538).
+> Its only purpose is to make the project build again: at that commit
+> `cargo install --path .` fails with five compile errors. No features,
+> runtime behaviour or CLI options are changed.
+>
+> **What changed from the official repo:**
+>
+> - `src/main.rs` — added the missing `KeyboardEnhancementFlags` and
+>   `PushKeyboardEnhancementFlags` imports from `crossterm::event` (only
+>   `PopKeyboardEnhancementFlags` was imported, yet all three are used).
+> - `src/player.rs` (2×) and `src/tui.rs` (1×) — `set_volume` was called on the
+>   `MprisControls` wrapper, which has no such method; it now calls through to
+>   the inner `MediaControls` field (`controls.controls.set_volume(..)`).
+>
+> Everything below this line is upstream's README, unchanged.
+
+---
+
 `navidrome-tui` is a terminal music client for
 [Navidrome](https://www.navidrome.org/) and other servers that expose a
 compatible Subsonic API.

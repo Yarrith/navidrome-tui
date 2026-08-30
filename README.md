@@ -3,7 +3,7 @@
 > **Fork notice.** This is a fork of
 > [leandro754/Navidrome-tui](https://github.com/leandro754/Navidrome-tui),
 > taken at commit [`6d855f0`](https://github.com/leandro754/Navidrome-tui/commit/6d855f0b9b4c6dc5f57538563d95c7c085d38538).
-> Its only purpose is to make the project build again: at that commit
+> Its only purpose is to make the project build again on my omarchy install: at that commit
 > `cargo install --path .` fails with five compile errors. No features,
 > runtime behaviour or CLI options are changed.
 >
